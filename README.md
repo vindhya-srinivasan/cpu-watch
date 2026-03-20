@@ -1,4 +1,4 @@
-# Real-Time Process Monitor
+# CPU Watch: Real-Time Process Monitor
 
 A small terminal dashboard for macOS and Linux that scans running processes, labels them contextually, highlights high CPU users, and optionally lowers priority for runaway tasks.
 
